@@ -1,1 +1,118 @@
-/* css styles */
+/* Quiet editorial styling for the homepage; project pages keep Quarto's defaults. */
+:root {
+  --jg-ink: #18212b;
+  --jg-muted: #63707d;
+  --jg-accent: #245c7a;
+  --jg-rule: #d9e0e7;
+}
+
+body {
+  background: #fbfcfd;
+  color: var(--jg-ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+a {
+  color: var(--jg-accent);
+}
+
+.quarto-about-trestles .about-image {
+  box-shadow: 0 14px 34px rgba(16, 24, 32, 0.13);
+  object-position: center 26%;
+}
+
+.quarto-about-trestles .quarto-title-block .title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 650;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.35rem;
+}
+
+.quarto-about-trestles .quarto-title-block .subtitle {
+  color: var(--jg-muted);
+  font-size: 1.12rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.quarto-about-trestles .about-contents p {
+  font-size: 1.06rem;
+  line-height: 1.7;
+  max-width: 68ch;
+}
+
+.quarto-about-trestles .about-contents h2 {
+  border-bottom: 1px solid var(--jg-rule);
+  color: var(--jg-muted);
+  font-size: 0.8rem;
+  font-weight: 650;
+  letter-spacing: 0.13em;
+  margin-top: 2.35rem;
+  padding-bottom: 0.55rem;
+  text-transform: uppercase;
+}
+
+.quarto-about-trestles .about-contents ul {
+  margin-top: 1rem;
+  padding-left: 1.15rem;
+}
+
+.quarto-about-trestles .about-contents li {
+  line-height: 1.55;
+  margin: 0.5rem 0;
+}
+
+.quarto-about-trestles .about-contents li::marker {
+  color: var(--jg-accent);
+}
+
+.quarto-about-trestles .about-links a {
+  color: var(--jg-muted) !important;
+  transition: color 160ms ease, transform 160ms ease;
+}
+
+.quarto-about-trestles .about-links a:hover,
+.quarto-about-trestles .about-links a:focus {
+  color: var(--jg-accent) !important;
+  transform: translateY(-1px);
+}
+
+.project-intro {
+  color: var(--jg-muted);
+  line-height: 1.65;
+  margin: 1.25rem 0 2rem;
+  max-width: 68ch;
+}
+
+.quarto-listing-container-grid .card {
+  border: 1px solid var(--jg-rule);
+  border-radius: 0.65rem;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+.quarto-listing-container-grid .card:hover {
+  border-color: #b7c8d4;
+}
+
+@media (max-width: 767px) {
+  .quarto-about-trestles .about-image {
+    height: 12rem !important;
+    width: 12rem !important;
+  }
+
+  .quarto-about-trestles .quarto-title-block .subtitle {
+    font-size: 1rem;
+  }
+
+  body .quarto-about-trestles .about-entity .about-links {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: auto;
+  }
+
+  body .quarto-about-trestles .about-entity .about-link {
+    padding: 0.45rem 0.65rem;
+  }
+}

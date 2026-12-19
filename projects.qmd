@@ -1,8 +1,12 @@
 ---
 title: "Projects"
-listing: 
+listing:
   contents: projects
   type: grid
   sort: "date desc"
   categories: false
 ---
+
+::: {.project-intro}
+Selected technical work from graduate studies and independent builds, focused on experimentation, measurement, modeling, and applied AI.
+:::

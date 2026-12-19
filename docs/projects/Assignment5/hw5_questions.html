@@ -66,8 +66,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../">
-<script src="../../site_libs/cookie-consent/cookie-consent.js"></script>
-<link href="../../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="../../site_libs/quarto-html/quarto.js"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
@@ -106,31 +104,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 }</script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-B730JHHC8P"></script>
 
-<script type="text/plain" cookie-consent="tracking">
+<script type="text/javascript">
 
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-B730JHHC8P', { 'anonymize_ip': false});
 </script>
-
-<script type="text/javascript" charset="UTF-8">
-document.addEventListener('DOMContentLoaded', function () {
-cookieconsent.run({
-  "notice_banner_type":"interstitial",
-  "consent_type":"implied",
-  "palette":"dark",
-  "language":"en",
-  "page_load_consent_levels":["strictly-necessary","functionality","tracking","targeting"],
-  "notice_banner_reject_button_hide":false,
-  "preferences_center_close_button_hide":false,
-  "website_name":""
-  ,
-"language":"en"
-  });
-});
-</script> 
-  
 <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js" integrity="sha512-c3Nl8+7g4LMSTdrm621y7kf9v3SDPnhxLNhcjFJbKECVnmZHTdo+IRO05sNLTH/D3vA6u1X32ehoLC7WFVdheg==" crossorigin="anonymous"></script>
 
 <script type="application/javascript">define('jquery', [],function() {return window.jQuery;})</script>
@@ -185,10 +165,6 @@ window.Quarto = {
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="../../about.html"> 
-<span class="menu-text">About</span></a>
-  </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../projects.html"> 
 <span class="menu-text">Projects</span></a>
@@ -285,7 +261,7 @@ Interactive Dataset
 </div>
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<div id="1cf10dc5" class="cell" data-execution_count="1">
+<div id="83003384" class="cell" data-execution_count="1">
 <div class="cell-output cell-output-display">
 <div>
 <style>.itables table td {
@@ -312,7 +288,7 @@ Interactive Dataset
 </style>
 <div class="itables">
 
-<table id="61ba0d40-86e6-4d7c-8439-1af5a56f94c0" class="display nowrap table table-sm table-striped small" data-quarto-postprocess="true">
+<table id="4a7c7a74-f360-4b7d-8b13-eb324768471c" class="display nowrap table table-sm table-striped small" data-quarto-postprocess="true">
 <thead>
 <tr class="header" style="text-align: right;">
 <th data-quarto-table-cell-role="th">rowid</th>
@@ -357,7 +333,7 @@ Interactive Dataset
 
     $(document).ready(function () {
         
-        $('#61ba0d40-86e6-4d7c-8439-1af5a56f94c0').DataTable(dt_args);
+        $('#4a7c7a74-f360-4b7d-8b13-eb324768471c').DataTable(dt_args);
     });
 </script>
 </div>
@@ -379,7 +355,7 @@ Interactive Dataset
 <p><strong>Formula</strong>: <span class="math display">\[
 \text{Centroids} = X[\text{indices}]
 \]</span></p>
-<div id="b286fb38" class="cell" data-execution_count="3">
+<div id="badaa76d" class="cell" data-execution_count="3">
 <div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> initialize_centroids(X, k):</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    indices <span class="op">=</span> np.random.choice(X.shape[<span class="dv">0</span>], k, replace<span class="op">=</span><span class="va">False</span>)</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> X[indices]</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -391,7 +367,7 @@ Interactive Dataset
 <p><strong>Formula</strong>: <span class="math display">\[
 d(x_i, c_j) = \sqrt{\sum_{m=1}^n (x_{im} - c_{jm})^2}
 \]</span></p>
-<div id="e84aab5c" class="cell" data-execution_count="4">
+<div id="ccb16e34" class="cell" data-execution_count="4">
 <div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> compute_distances(X, centroids):</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>    distances <span class="op">=</span> np.zeros((X.shape[<span class="dv">0</span>], <span class="bu">len</span>(centroids)))</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i, centroid <span class="kw">in</span> <span class="bu">enumerate</span>(centroids):</span>
@@ -405,7 +381,7 @@ d(x_i, c_j) = \sqrt{\sum_{m=1}^n (x_{im} - c_{jm})^2}
 <p><strong>Formula</strong>: <span class="math display">\[
 \text{Cluster Assignment} = \arg\min_{j} d(x_i, c_j)
 \]</span></p>
-<div id="83b7db08" class="cell" data-execution_count="5">
+<div id="abbe3dc6" class="cell" data-execution_count="5">
 <div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> assign_clusters(distances):</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.argmin(distances, axis<span class="op">=</span><span class="dv">1</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
@@ -416,7 +392,7 @@ d(x_i, c_j) = \sqrt{\sum_{m=1}^n (x_{im} - c_{jm})^2}
 <p><strong>Formula</strong>: <span class="math display">\[
 c_j = \frac{1}{|C_j|} \sum_{x_i \in C_j} x_i
 \]</span></p>
-<div id="5cfde748" class="cell" data-execution_count="6">
+<div id="144bcaff" class="cell" data-execution_count="6">
 <div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> update_centroids(X, labels, k):</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    centroids <span class="op">=</span> np.zeros((k, X.shape[<span class="dv">1</span>]))</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(k):</span>
@@ -428,7 +404,7 @@ c_j = \frac{1}{|C_j|} \sum_{x_i \in C_j} x_i
 <section id="kmeans-function" class="level3">
 <h3 class="anchored" data-anchor-id="kmeans-function">KMeans Function</h3>
 <p>Lastly, we iterate through the steps until the centroids do not change significantly.</p>
-<div id="1ac71243" class="cell" data-execution_count="7">
+<div id="98aba8d7" class="cell" data-execution_count="7">
 <div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> kmeans(X, k, max_iters<span class="op">=</span><span class="dv">100</span>, tol<span class="op">=</span><span class="fl">1e-4</span>):</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    centroids <span class="op">=</span> initialize_centroids(X, k)</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(max_iters):</span>
@@ -447,7 +423,7 @@ c_j = \frac{1}{|C_j|} \sum_{x_i \in C_j} x_i
 <section id="implementation-and-visualizations" class="level1">
 <h1>Implementation and Visualizations</h1>
 <p>Below, we will visualize the KMeans algorithm as iterates until there is no significant change in the centroids position.</p>
-<div id="e6135825" class="cell" data-execution_count="9">
+<div id="56c8082f" class="cell" data-execution_count="9">
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -466,34 +442,6 @@ c_j = \frac{1}{|C_j|} \sum_{x_i \in C_j} x_i
 <div>
 <figure class="figure">
 <p><img src="hw5_questions_files/figure-html/cell-10-output-3.png" width="662" height="523" class="figure-img"></p>
-</figure>
-</div>
-</div>
-<div class="cell-output cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="hw5_questions_files/figure-html/cell-10-output-4.png" width="662" height="523" class="figure-img"></p>
-</figure>
-</div>
-</div>
-<div class="cell-output cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="hw5_questions_files/figure-html/cell-10-output-5.png" width="662" height="523" class="figure-img"></p>
-</figure>
-</div>
-</div>
-<div class="cell-output cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="hw5_questions_files/figure-html/cell-10-output-6.png" width="662" height="523" class="figure-img"></p>
-</figure>
-</div>
-</div>
-<div class="cell-output cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="hw5_questions_files/figure-html/cell-10-output-7.png" width="662" height="523" class="figure-img"></p>
 </figure>
 </div>
 </div>
@@ -642,7 +590,7 @@ Custom KMeans vs SKlearn KMeans
 <section id="within-cluster-sum-of-squares-and-silhouette-scores" class="level1">
 <h1>Within-Cluster Sum of Squares and Silhouette Scores</h1>
 <p>To determine the optimal number of clusters, we examine WCSS and Silhouette Scores for different values of K. These metrics help us assess cluster cohesion and separation.</p>
-<div id="28fc361c" class="cell" data-execution_count="10">
+<div id="82b05aa0" class="cell" data-execution_count="10">
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -1074,19 +1022,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 });
 </script>
 </div> <!-- /content -->
-<footer class="footer">
-  <div class="nav-footer">
-    <div class="nav-footer-left">
-      &nbsp;
-    </div>   
-    <div class="nav-footer-center">
-
-<div class="cookie-consent-footer"><a href="#" id="open_preferences_center">Cookie Preferences</a></div></div>
-    <div class="nav-footer-right">
-      &nbsp;
-    </div>
-  </div>
-</footer>
 
 
 

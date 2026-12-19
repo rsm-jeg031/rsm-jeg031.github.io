@@ -11,9 +11,6 @@ website:
     storage: cookies
     anonymize-ip: false
     version: 4
-  cookie-consent:
-    style: interstitial
-    palette: dark
   navbar:
     left:
       - href: projects.qmd
